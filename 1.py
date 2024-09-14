@@ -1,8 +1,4 @@
-import numpy as np
-
-dictionary = {
-    'nama': 'bryan',
-    'age':  70
-}
-
-print(dictionary['nama'])
+import cv2
+img = cv2.imread('Nobunaga.webp')
+cv2.imshow("Nobunaga", img)
+cv2.waitKey(0)
