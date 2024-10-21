@@ -39,4 +39,10 @@ for corners in enhanced_corner:
     y = corners[1]
     x = corners[0]
 
-    yes_subpix
+    yes_subpix[y, x] = [0, 0, 255]
+
+# Jika pakai plt, gambarnya jadiin BGR -> RGB
+# imshow di cv2 (string, obj img), plt(obj, img)
+# enumerate(os.listdir(directory))
+# blur, medianBlue, Gaussian Blue, bilateral filter built - in function gaperlu user - defined function
+# Histogra, equalization cv2.equalizeHist(obj img array)

@@ -13,15 +13,10 @@ gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 
 # Image Transformation
 _, binary_image = cv2.threshold(gray_image, 100, 255, cv2.THRESH_BINARY)
-
 _, inv_binary_image = cv2.threshold(gray_image, 100, 255, cv2.THRESH_BINARY_INV)
-
 _, trunc_image = cv2.threshold(gray_image, 100, 255, cv2.THRESH_TRUNC)
-
 _, tozero_image = cv2.threshold(gray_image, 100, 255, cv2.THRESH_TOZERO)
-
 _, tozeroinv_image = cv2.threshold(gray_image, 100, 255, cv2.THRESH_TOZERO_INV)
-
 _, otsu_image = cv2.threshold(gray_image, 100, 255, cv2.THRESH_OTSU)
 
 

@@ -3,5 +3,4 @@ Equalize Histogram
 Threshold blur -> binary, inv_binary, trunc, tozero, tozero_nv
 laplace_sobel
 harris -> with sobel
-
 detectAndCompute
