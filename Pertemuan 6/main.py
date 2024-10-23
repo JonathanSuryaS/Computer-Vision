@@ -47,7 +47,7 @@ for index, img in enumerate(data):
     grayscale_data = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     grayscale_data = cv2.medianBlur(grayscale_data, 3)
     grayscale_data = cv2.equalizeHist(grayscale_data)
-    
+        
     img_keypoint, img_descriptor = sift.detectAndCompute(grayscale_data, None)
     image_descriptor = np.float32(img_descriptor)
     
