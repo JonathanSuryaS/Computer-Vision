@@ -45,4 +45,4 @@ for corners in enhanced_corner:
 # imshow di cv2 (string, obj img), plt(obj, img)
 # enumerate(os.listdir(directory))
 # blur, medianBlue, Gaussian Blue, bilateral filter built - in function gaperlu user - defined function
-# Histogra, equalization cv2.equalizeHist(obj img array)
+# Histogram, equalization cv2.equalizeHist(obj img array)
